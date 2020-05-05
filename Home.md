@@ -1,1 +1,1 @@
-Welcome to the set-sat-life wiki!
+[1. 앱 개발 계획서](https://github.com/Bolgasaliee/set-sat-life/wiki/%EC%95%B1-%EA%B0%9C%EB%B0%9C-%EA%B3%84%ED%9A%8D%EC%84%9C)
