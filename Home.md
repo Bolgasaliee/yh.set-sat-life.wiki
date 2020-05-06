@@ -1,1 +1,6 @@
-[1. 앱 개발 계획서](https://github.com/Bolgasaliee/set-sat-life/wiki/%EC%95%B1-%EA%B0%9C%EB%B0%9C-%EA%B3%84%ED%9A%8D%EC%84%9C)
+1. 개요
+ _1._ 서비스 개요
+ _2._ 기획 의도
+2. 소비 타겟
+3. 주요 기능
+4. 
